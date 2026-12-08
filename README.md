@@ -1,12 +1,12 @@
 # C.O.R.E. AI
 
-**An AI-assisted workspace for discovering, reading, and comparing research papers.**
+**Open, extensible infrastructure for discovering, retrieving, and analyzing scholarly literature, with an initial focus on underrepresented research communities.**
 
 English · [Português (Brasil)](README.pt-BR.md)
 
-C.O.R.E. stands for **Corpus Orchestration & Retrieval Engine**. It brings literature search, paper processing, and chat into a single workspace so researchers and students can build a reading corpus around a question and follow the results back to their sources.
+C.O.R.E. stands for **Corpus Orchestration & Retrieval Engine**. It connects scholarly sources to a shared workflow for finding papers, retrieving metadata and available full text, and organizing the results for analysis. Its research workspace brings these capabilities together so researchers can build a corpus around a question and trace results back to their sources. AI-assisted synthesis is one application of this infrastructure.
 
-The project started with [SBC OpenLib](https://sol.sbc.org.br/), the open-access digital library of the Brazilian Computer Society, to make Brazilian computing research easier to discover. A separate [OpenAlex](https://openalex.org/) search already reaches a wider scholarly index.
+The first focus is research from communities that are underrepresented in major scholarly indexes. The project started with [SBC OpenLib](https://sol.sbc.org.br/), the open-access digital library of the Brazilian Computer Society, to make Brazilian computing research easier to discover. A separate [OpenAlex](https://openalex.org/) search already reaches a wider scholarly index.
 
 **Our goal is to make C.O.R.E. useful to researchers anywhere in the world.** We want to bring together more digital libraries and scholarly indexes across countries, languages, and disciplines. We're looking for open-source contributors to help us get there. [See how to contribute](#contributing).
 

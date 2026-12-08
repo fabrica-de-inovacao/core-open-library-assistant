@@ -1,12 +1,12 @@
 # C.O.R.E. AI
 
-**Um espaço de trabalho com IA para encontrar, ler e comparar artigos científicos.**
+**Infraestrutura aberta e extensível para descoberta, recuperação e análise de literatura científica, com foco inicial em comunidades acadêmicas sub-representadas.**
 
 [English](README.md) · Português (Brasil)
 
-C.O.R.E. é a sigla de **Corpus Orchestration & Retrieval Engine**. O projeto reúne busca bibliográfica, processamento de artigos e chat em um só lugar, para que pesquisadores e estudantes possam montar um corpus de leitura a partir de uma pergunta e voltar às fontes de cada resultado.
+C.O.R.E. é a sigla de **Corpus Orchestration & Retrieval Engine**. O projeto conecta fontes acadêmicas a um fluxo comum para encontrar artigos, recuperar metadados e textos completos quando disponíveis e organizar os resultados para análise. O espaço de trabalho reúne esses recursos para que pesquisadores possam montar um corpus a partir de uma pergunta e voltar às fontes dos resultados. A síntese assistida por IA é uma das aplicações dessa infraestrutura.
 
-O projeto nasceu com a [SBC OpenLib](https://sol.sbc.org.br/), biblioteca digital de acesso aberto da Sociedade Brasileira de Computação, para facilitar a descoberta de trabalhos da comunidade brasileira de computação. A busca separada no [OpenAlex](https://openalex.org/) já amplia o alcance para um índice acadêmico mais abrangente.
+O foco inicial é a produção científica de comunidades sub-representadas nos grandes índices acadêmicos. O projeto nasceu com a [SBC OpenLib](https://sol.sbc.org.br/), biblioteca digital de acesso aberto da Sociedade Brasileira de Computação, para facilitar a descoberta de trabalhos da comunidade brasileira de computação. A busca separada no [OpenAlex](https://openalex.org/) já amplia o alcance para um índice acadêmico mais abrangente.
 
 **Nosso objetivo é tornar o C.O.R.E. útil para quem pesquisa em qualquer parte do mundo.** Queremos reunir mais bibliotecas digitais e índices acadêmicos de diferentes países, idiomas e áreas do conhecimento. Buscamos pessoas para ajudar a construir essa expansão em código aberto. [Veja como contribuir](#como-contribuir).
 
